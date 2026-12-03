@@ -6,7 +6,7 @@
 
 Made in March 2026.
 
-Submits your weekly דוח 1 (Report 1) attendance on one.prat.idf.il from a JSON plan, with no browser.
+Submits your weekly דוח 1 (Report 1) attendance from a JSON plan, with no browser.
 
 Filling in דוח 1 by hand, every day or every week depending on the situation, was a pain, so
 this bot does it instead :). It signs in to the site the way the browser does, reconstructed using requests (Microsoft Entra, password, SMS code, OAuth token), then posts a report for today and each of the next seven days
